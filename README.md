@@ -2,7 +2,7 @@
 
 # Transformers in Action
 
-### Companion notebooks: every chapter explained, executed and ready to run
+
 
 Ten notebooks that follow the book by Nicole Koenigstein,<br>
 from the first attention weight to a guarded chatbot. Written for people who are learning this for the first time.
